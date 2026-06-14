@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Bytecode cache
+__pycache__/
+*.py[cod]
+
+# Large model file — download on first run (see README)
+face_landmarker.task
+
+# macOS metadata
+.DS_Store

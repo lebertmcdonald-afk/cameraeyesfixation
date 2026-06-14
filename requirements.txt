@@ -1,0 +1,4 @@
+mediapipe==0.10.35
+numpy==2.4.6
+opencv-python==4.13.0.92
+pyvirtualcam==0.15.0
